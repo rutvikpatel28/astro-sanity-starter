@@ -1,0 +1,65 @@
+---
+import StaticHeader from '@components/StaticHeader.astro';
+import StaticFooter from '@components/StaticFooter.astro';
+
+import '../styles/globals.css';
+
+interface Props {
+    title: string;
+    description: string;
+}
+
+const { title, description } = Astro.props;
+const siteName = 'Medico Helper';
+const fullTitle = `${title} | ${siteName}`;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://medicohelper.netlify.app');
+---
+
+<!doctype html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>{fullTitle}</title>
+        <meta name="generator" content={Astro.generator} />
+        <meta name="description" content={description} />
+        <meta name="robots" content="index, follow" />
+        <meta name="author" content="Medico Helper" />
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+        <!-- Canonical URL -->
+        <link rel="canonical" href={canonicalURL} />
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={canonicalURL} />
+        <meta property="og:title" content={fullTitle} />
+        <meta property="og:description" content={description} />
+        <meta property="og:site_name" content={siteName} />
+
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content={canonicalURL} />
+        <meta name="twitter:title" content={fullTitle} />
+        <meta name="twitter:description" content={description} />
+
+        <!-- Additional SEO -->
+        <meta name="geo.region" content="IN" />
+        <meta name="geo.placename" content="India" />
+        <meta name="language" content="English" />
+    </head>
+    <body class="antialiased bg-base-100 text-base-content" style="font-family: 'Inter', sans-serif;">
+        <StaticHeader />
+        <main>
+            <slot />
+        </main>
+        <StaticFooter />
+    </body>
+</html>

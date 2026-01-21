@@ -1,32 +1,39 @@
 @import 'tailwindcss';
 @plugin "daisyui";
 
+/* Medico Helper - Medical Education Platform Theme */
+/* Professional medical color palette: Blue/Green/White */
+
 @plugin "daisyui/theme" {
     name: 'dark';
-    --color-primary: #ffae9c;
-    --color-primary-content: #171227;
-    --color-secondary: #fff2d7;
-    --color-secondary-content: #171227;
-    --color-accent: #e3f1ff;
-    --color-accent-content: #171227;
-    --color-neutral: #2e293c;
-    --color-neutral-content: #ffffff;
-    --color-base-100: #171227;
-    --color-base-200: #2e293c;
-    --color-base-content: #ffffff;
+    --color-primary: #0ea5e9;
+    --color-primary-content: #ffffff;
+    --color-secondary: #10b981;
+    --color-secondary-content: #ffffff;
+    --color-accent: #06b6d4;
+    --color-accent-content: #ffffff;
+    --color-neutral: #1e293b;
+    --color-neutral-content: #f1f5f9;
+    --color-base-100: #0f172a;
+    --color-base-200: #1e293b;
+    --color-base-content: #f1f5f9;
 }
 
 @plugin "daisyui/theme" {
     name: 'light';
-    --color-primary: #ffae9c;
-    --color-primary-content: #171227;
-    --color-secondary: #fff2d7;
-    --color-secondary-content: #171227;
-    --color-accent: #e3f1ff;
-    --color-accent-content: #171227;
-    --color-neutral: #171227;
+    --color-primary: #0284c7;
+    --color-primary-content: #ffffff;
+    --color-secondary: #059669;
+    --color-secondary-content: #ffffff;
+    --color-accent: #0891b2;
+    --color-accent-content: #ffffff;
+    --color-neutral: #1e293b;
     --color-neutral-content: #ffffff;
     --color-base-100: #ffffff;
-    --color-base-200: #d7d8e4;
-    --color-base-content: #171227;
+    --color-base-200: #f1f5f9;
+    --color-base-content: #1e293b;
+    --color-info: #0ea5e9;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-error: #ef4444;
 }
