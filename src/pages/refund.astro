@@ -1,0 +1,272 @@
+---
+import StaticLayout from '../layouts/StaticLayout.astro';
+
+const lastUpdated = 'January 21, 2026';
+---
+
+<StaticLayout
+    title="Refund and Cancellation Policy"
+    description="Understand Medico Helper's refund and cancellation policy for medical notes, workshops, and conference registrations."
+>
+    <!-- Hero Section -->
+    <section class="py-12 lg:py-16 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl font-bold text-base-content mb-4">Refund and Cancellation Policy</h1>
+            <p class="text-base-content/70">
+                Last updated: {lastUpdated}
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-12 lg:py-16 bg-base-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="prose prose-lg max-w-none">
+
+                <div class="bg-base-200 rounded-xl p-6 mb-8">
+                    <p class="text-base-content/80 m-0">
+                        At Medico Helper, we strive to provide high-quality educational resources and experiences. This policy outlines our refund and cancellation terms for different types of products and services.
+                    </p>
+                </div>
+
+                <!-- Quick Summary -->
+                <div class="bg-primary/10 rounded-xl p-6 mb-8">
+                    <h3 class="text-xl font-bold text-base-content mb-4">Quick Summary</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-base-100 rounded-lg p-4">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-error" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                                </svg>
+                                <span class="font-bold text-base-content">Medical Notes</span>
+                            </div>
+                            <p class="text-sm text-base-content/70 m-0">Non-refundable after download</p>
+                        </div>
+                        <div class="bg-base-100 rounded-lg p-4">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="font-bold text-base-content">Workshops</span>
+                            </div>
+                            <p class="text-sm text-base-content/70 m-0">Refundable up to 7 days before event</p>
+                        </div>
+                        <div class="bg-base-100 rounded-lg p-4">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="font-bold text-base-content">Conferences</span>
+                            </div>
+                            <p class="text-sm text-base-content/70 m-0">Refundable up to 14 days before event</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">1. Digital Products (Medical Notes)</h2>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">1.1 Non-Refundable Policy</h3>
+                <p class="text-base-content/80 mb-4">
+                    Due to the nature of digital products, <strong>all medical notes and study materials are non-refundable once downloaded or accessed</strong>. This is because:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Digital products can be instantly copied and distributed</li>
+                    <li>Once delivered, we cannot verify that the content has been deleted</li>
+                    <li>The full product is available immediately upon purchase</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">1.2 Exceptions</h3>
+                <p class="text-base-content/80 mb-4">
+                    We may consider refund requests in the following exceptional circumstances:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li><strong>Technical Issues:</strong> If you are unable to download or access the purchased content due to technical problems on our end, and we cannot resolve the issue within 48 hours</li>
+                    <li><strong>Duplicate Purchase:</strong> If you accidentally purchased the same product twice, we will refund the duplicate purchase</li>
+                    <li><strong>Incorrect Product:</strong> If you received a different product than what was ordered due to an error on our part</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">1.3 How to Request</h3>
+                <p class="text-base-content/80 mb-4">
+                    For exceptional refund requests regarding digital products:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Contact us within 24 hours of purchase</li>
+                    <li>Provide your order ID and detailed explanation</li>
+                    <li>Include screenshots or evidence of the issue (if applicable)</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">2. Workshop Registrations</h2>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">2.1 Cancellation Timeline</h3>
+                <div class="overflow-x-auto mb-6">
+                    <table class="table table-zebra w-full">
+                        <thead>
+                            <tr>
+                                <th class="text-base-content">Cancellation Time</th>
+                                <th class="text-base-content">Refund Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-base-content/80">More than 7 days before workshop</td>
+                                <td class="text-base-content/80 font-semibold text-success">100% refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">3-7 days before workshop</td>
+                                <td class="text-base-content/80 font-semibold text-warning">50% refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">Less than 3 days before workshop</td>
+                                <td class="text-base-content/80 font-semibold text-error">No refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">No-show / After workshop begins</td>
+                                <td class="text-base-content/80 font-semibold text-error">No refund</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">2.2 Transfer Option</h3>
+                <p class="text-base-content/80 mb-4">
+                    If you cannot attend a workshop, you may transfer your registration to another person up to 3 days before the event. To request a transfer:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Email us with your order details and the new participant's information</li>
+                    <li>The new participant must meet eligibility requirements (if any)</li>
+                    <li>Transfers are allowed only once per registration</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">2.3 Rescheduling</h3>
+                <p class="text-base-content/80 mb-4">
+                    If the same workshop is offered on a future date, you may request to reschedule your registration instead of a refund, subject to availability.
+                </p>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">3. Conference Registrations</h2>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">3.1 Cancellation Timeline</h3>
+                <div class="overflow-x-auto mb-6">
+                    <table class="table table-zebra w-full">
+                        <thead>
+                            <tr>
+                                <th class="text-base-content">Cancellation Time</th>
+                                <th class="text-base-content">Refund Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-base-content/80">More than 14 days before conference</td>
+                                <td class="text-base-content/80 font-semibold text-success">100% refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">7-14 days before conference</td>
+                                <td class="text-base-content/80 font-semibold text-warning">75% refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">3-7 days before conference</td>
+                                <td class="text-base-content/80 font-semibold text-warning">50% refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">Less than 3 days before conference</td>
+                                <td class="text-base-content/80 font-semibold text-error">No refund</td>
+                            </tr>
+                            <tr>
+                                <td class="text-base-content/80">No-show / After conference begins</td>
+                                <td class="text-base-content/80 font-semibold text-error">No refund</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">3.2 Transfer Option</h3>
+                <p class="text-base-content/80 mb-4">
+                    Conference registrations may be transferred to another participant up to 7 days before the event. Transfer requests must include complete details of the new participant.
+                </p>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">4. Event Cancellation by Medico Helper</h2>
+                <p class="text-base-content/80 mb-4">
+                    If we cancel a workshop or conference for any reason:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li><strong>Full Refund:</strong> You will receive a 100% refund of your registration fee</li>
+                    <li><strong>Notification:</strong> We will notify you via email as soon as possible</li>
+                    <li><strong>Rescheduling Option:</strong> If the event is rescheduled, you may choose to transfer your registration or receive a refund</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">5. Refund Process</h2>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">5.1 How to Request a Refund</h3>
+                <p class="text-base-content/80 mb-4">
+                    To request a refund, please follow these steps:
+                </p>
+                <ol class="list-decimal pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Email us at <strong>support@medicohelper.com</strong> with the subject line "Refund Request - [Order ID]"</li>
+                    <li>Include your full name, order ID, and reason for the refund request</li>
+                    <li>For workshop/conference cancellations, specify the event name and date</li>
+                    <li>Wait for our confirmation email acknowledging your request</li>
+                </ol>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">5.2 Processing Time</h3>
+                <p class="text-base-content/80 mb-4">
+                    Once approved, refunds will be processed as follows:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li><strong>Processing:</strong> 3-5 business days to process the refund</li>
+                    <li><strong>Credit/Debit Card:</strong> 5-10 business days to reflect in your account</li>
+                    <li><strong>Net Banking/UPI:</strong> 5-7 business days to reflect in your account</li>
+                </ul>
+                <p class="text-base-content/80 mb-4">
+                    Refunds will be credited to the original payment method used for the purchase.
+                </p>
+
+                <h3 class="text-xl font-semibold text-base-content mt-6 mb-3">5.3 Refund Processing</h3>
+                <p class="text-base-content/80 mb-4">
+                    All refunds are processed through our payment gateway. The refund will be credited to the same bank account/card/UPI that was used for the original transaction.
+                </p>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">6. Partial Refunds</h2>
+                <p class="text-base-content/80 mb-4">
+                    In some cases, partial refunds may be applicable:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Bundle purchases where only some items are eligible for refund</li>
+                    <li>Early bird discounts may affect the refund calculation</li>
+                    <li>Transaction fees may be deducted from the refund amount where applicable</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">7. Disputes</h2>
+                <p class="text-base-content/80 mb-4">
+                    If you have a dispute regarding a refund decision:
+                </p>
+                <ul class="list-disc pl-6 text-base-content/80 space-y-2 mb-6">
+                    <li>Contact us with detailed information about your concern</li>
+                    <li>We will review your case within 5 business days</li>
+                    <li>Our decision on dispute resolution will be final</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-base-content mt-8 mb-4">8. Contact Information</h2>
+                <p class="text-base-content/80 mb-4">
+                    For all refund and cancellation inquiries, please contact us:
+                </p>
+                <div class="bg-base-200 rounded-xl p-6">
+                    <p class="text-base-content/80 mb-2">
+                        <strong>Email:</strong> support@medicohelper.com
+                    </p>
+                    <p class="text-base-content/80 mb-2">
+                        <strong>Subject Line:</strong> "Refund Request - [Your Order ID]"
+                    </p>
+                    <p class="text-base-content/80 mb-0">
+                        <strong>Response Time:</strong> Within 24-48 hours
+                    </p>
+                </div>
+
+                <div class="bg-warning/10 rounded-xl p-6 mt-8">
+                    <p class="text-base-content/80 m-0">
+                        <strong>Important:</strong> Please read this policy carefully before making a purchase. By completing a transaction on our website, you acknowledge that you have read, understood, and agreed to this Refund and Cancellation Policy.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</StaticLayout>

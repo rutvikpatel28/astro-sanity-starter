@@ -1,0 +1,10 @@
+# Medico Helper Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://medicohelper.netlify.app/sitemap-index.xml
+
+# Disallow admin and internal paths
+Disallow: /admin/
+Disallow: /studio/
